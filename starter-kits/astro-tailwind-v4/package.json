@@ -9,9 +9,9 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/react": "^4.3.0",
+    "@astrojs/react": "^6.0.1",
     "@subframe/core": "^1.143.0",
-    "@tailwindcss/vite": "^4.1.8",
+    "@tailwindcss/vite": "^4.3.2",
     "astro": "^5.9.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
